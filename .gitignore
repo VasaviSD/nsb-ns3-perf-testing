@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Keep structure, ignore generated run artifacts
+results/*
+!results/.gitkeep
