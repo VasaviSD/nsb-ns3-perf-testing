@@ -100,7 +100,7 @@ Run the requested full matrix:
 ```bash
 cd nsb-ns3-perf-testing
 export NSB_NS3_BASE_DIR=/home/<USER>
-./scripts/run_perf_sweep.sh --duration 10 --warmup 1
+./scripts/run_perf_sweep.sh --duration 10
 ```
 
 This runs:

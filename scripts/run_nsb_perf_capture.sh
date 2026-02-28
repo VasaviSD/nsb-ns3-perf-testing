@@ -304,13 +304,7 @@ awk -F',' '
   }
 ' "$SAMPLES_CSV" > "$RESOURCE_STATS"
 
-{
-  echo "==== RATE SUMMARY ===="
-  grep -A3 -E "^==== RATE SUMMARY ====" "$PYTHON_LOG" || true
-  echo
-  echo "==== FINAL SUMMARY ===="
-  grep -E "^==== FINAL SUMMARY ====$|^rate=" "$PYTHON_LOG" || true
-} > "$PARSED_METRICS"
+awk '/^==== SUMMARY ====$/,/^=+$/' "$PYTHON_LOG" > "$PARSED_METRICS"
 
 {
   echo "python_exit_code: $PY_EXIT"
